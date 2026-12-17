@@ -4,6 +4,8 @@ An end-to-end exploratory data analysis (EDA) project using Seaborn's NYC taxi d
 
 > **Portfolio focus:** turn raw trip records into clear, reproducible evidence about fare patterns, trip distance, pickup locations, tips and payment mix. All numerical findings are calculated from the cleaned dataset when the notebook is executed.
 
+[**Read the one-page project report (PDF)**](docs/Project_Report.pdf)
+
 ## Project at a glance
 
 | Item | Details |
